@@ -1,6 +1,8 @@
+
+
 # SceneCompleter: Dense 3D Scene Completion for Generative Novel View Synthesis
 
-[**Paper**](https://arxiv.org/abs/2506.10981) | [**Project Page**](https://chen-wl20.github.io/SceneCompleter//)
+[**Paper**](https://arxiv.org/abs/2506.10981) | [**Project Page**](https://chen-wl20.github.io/SceneCompleter/)
 
 > Official implementation of SceneCompleter: Dense 3D Scene Completion for Generative Novel View Synthesis.
 
@@ -39,7 +41,6 @@ Quantitative comparison of zero-shot novel view synthesis on Tanks-and-Temples, 
 
 <!-- 
 ## Acknowledgement -->
-
 
 
 
